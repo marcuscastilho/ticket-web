@@ -1,0 +1,254 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-sans: "Segoe UI", "Aptos", "Inter", sans-serif;
+    --font-mono: "Cascadia Code", "Fira Code", monospace;
+    --font-serif: "Georgia", serif;
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+    --color-success: var(--success);
+    --color-success-foreground: var(--success-foreground);
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+    --color-chart-1: var(--chart-1);
+    --color-chart-2: var(--chart-2);
+    --color-chart-3: var(--chart-3);
+    --color-chart-4: var(--chart-4);
+    --color-chart-5: var(--chart-5);
+    --color-sidebar: var(--sidebar);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --neutral-0: #ffffff;
+    --neutral-50: #f8f8f7;
+    --neutral-100: #efefed;
+    --neutral-200: #dededb;
+    --neutral-300: #c7c7c2;
+    --neutral-400: #9f9f98;
+    --neutral-500: #73736c;
+    --neutral-600: #55554f;
+    --neutral-700: #3f3f3a;
+    --neutral-800: #2b2b27;
+    --neutral-900: #1a1a17;
+    --neutral-950: #10100e;
+
+    --background: var(--neutral-100);
+    --foreground: var(--neutral-950);
+    --card: var(--neutral-50);
+    --card-foreground: var(--neutral-950);
+    --popover: var(--neutral-50);
+    --popover-foreground: var(--neutral-950);
+    --primary: var(--neutral-900);
+    --primary-foreground: var(--neutral-0);
+    --secondary: var(--neutral-200);
+    --secondary-foreground: var(--neutral-900);
+    --muted: var(--neutral-200);
+    --muted-foreground: var(--neutral-600);
+    --accent: var(--neutral-300);
+    --accent-foreground: var(--neutral-950);
+    --destructive: var(--neutral-800);
+    --destructive-foreground: var(--neutral-0);
+    --success: var(--neutral-700);
+    --success-foreground: var(--neutral-0);
+    --border: var(--neutral-300);
+    --input: var(--neutral-200);
+    --ring: var(--neutral-600);
+    --chart-1: var(--neutral-900);
+    --chart-2: var(--neutral-700);
+    --chart-3: var(--neutral-500);
+    --chart-4: var(--neutral-300);
+    --chart-5: var(--neutral-200);
+    --radius: 0.85rem;
+    --sidebar: var(--neutral-950);
+    --sidebar-foreground: var(--neutral-100);
+    --sidebar-primary: var(--neutral-0);
+    --sidebar-primary-foreground: var(--neutral-950);
+    --sidebar-accent: var(--neutral-800);
+    --sidebar-accent-foreground: var(--neutral-50);
+    --sidebar-border: var(--neutral-700);
+    --sidebar-ring: var(--neutral-400);
+    --surface-glow: color-mix(in oklab, var(--foreground) 8%, transparent);
+    --surface-wash: color-mix(in oklab, var(--card) 86%, transparent);
+}
+
+.dark {
+    --background: var(--neutral-950);
+    --foreground: var(--neutral-100);
+    --card: var(--neutral-900);
+    --card-foreground: var(--neutral-100);
+    --popover: var(--neutral-900);
+    --popover-foreground: var(--neutral-100);
+    --primary: var(--neutral-0);
+    --primary-foreground: var(--neutral-950);
+    --secondary: var(--neutral-800);
+    --secondary-foreground: var(--neutral-100);
+    --muted: var(--neutral-800);
+    --muted-foreground: var(--neutral-400);
+    --accent: var(--neutral-700);
+    --accent-foreground: var(--neutral-50);
+    --destructive: var(--neutral-200);
+    --destructive-foreground: var(--neutral-950);
+    --success: var(--neutral-300);
+    --success-foreground: var(--neutral-950);
+    --border: var(--neutral-700);
+    --input: var(--neutral-800);
+    --ring: var(--neutral-400);
+    --chart-1: var(--neutral-50);
+    --chart-2: var(--neutral-300);
+    --chart-3: var(--neutral-500);
+    --chart-4: var(--neutral-700);
+    --chart-5: var(--neutral-800);
+    --sidebar: var(--neutral-950);
+    --sidebar-foreground: var(--neutral-100);
+    --sidebar-primary: var(--neutral-0);
+    --sidebar-primary-foreground: var(--neutral-950);
+    --sidebar-accent: var(--neutral-800);
+    --sidebar-accent-foreground: var(--neutral-50);
+    --sidebar-border: var(--neutral-700);
+    --sidebar-ring: var(--neutral-400);
+    --surface-glow: color-mix(in oklab, var(--foreground) 10%, transparent);
+    --surface-wash: color-mix(in oklab, var(--background) 92%, transparent);
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+        scrollbar-width: thin;
+        scrollbar-color: color-mix(in oklab, var(--color-ring) 72%, var(--color-card))
+            color-mix(in oklab, var(--color-muted) 55%, transparent);
+    }
+    body {
+        @apply bg-background text-foreground;
+        background-image:
+            radial-gradient(circle at top, var(--surface-glow), transparent 30%),
+            linear-gradient(180deg, color-mix(in oklab, var(--color-muted) 35%, transparent), transparent 35%);
+        min-height: 100vh;
+        scrollbar-gutter: stable;
+    }
+
+    a {
+        @apply cursor-pointer font-semibold transition-colors;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        @apply font-bold text-foreground;
+    }
+
+    *::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+
+    *::-webkit-scrollbar-track {
+        background: color-mix(in oklab, var(--color-muted) 55%, transparent);
+        border-radius: 999px;
+    }
+
+    *::-webkit-scrollbar-thumb {
+        background: color-mix(in oklab, var(--color-ring) 72%, var(--color-card));
+        border: 2px solid transparent;
+        border-radius: 999px;
+        background-clip: padding-box;
+    }
+
+    *::-webkit-scrollbar-thumb:hover {
+        background: color-mix(in oklab, var(--color-ring) 88%, var(--color-card));
+        background-clip: padding-box;
+    }
+
+    [data-slot="dialog-content"],
+    [data-slot="sheet-content"] {
+        scrollbar-gutter: stable both-edges;
+        overscroll-behavior: contain;
+    }
+}
+
+@layer utilities {
+    .animate-page-enter {
+        animation: page-enter 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .animate-nav-progress {
+        animation: nav-progress 1.05s ease-in-out infinite;
+        transform-origin: left center;
+    }
+
+    .surface-grid {
+        background-image:
+            linear-gradient(to right, color-mix(in oklab, var(--color-border) 50%, transparent) 1px, transparent 1px),
+            linear-gradient(to bottom, color-mix(in oklab, var(--color-border) 50%, transparent) 1px, transparent 1px);
+        background-size: 32px 32px;
+    }
+
+    .auth-shell {
+        background-image:
+            radial-gradient(circle at top, var(--surface-glow), transparent 28%),
+            linear-gradient(180deg, var(--surface-wash), var(--color-background));
+    }
+
+    .surface-glow {
+        background-image: radial-gradient(circle at top right, var(--surface-glow), transparent 28%);
+    }
+}
+
+@keyframes page-enter {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes nav-progress {
+    0% {
+        transform: translateX(-110%) scaleX(0.45);
+    }
+
+    55% {
+        transform: translateX(70%) scaleX(0.95);
+    }
+
+    100% {
+        transform: translateX(260%) scaleX(0.55);
+    }
+}
